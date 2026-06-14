@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เว็บไซต์แนะนำตัวเอง</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Kanit',sans-serif;
+      background:#f4f6f9;
+      color:#333;
+      line-height:1.6;
+    }
+
+    /* Header */
+    header{
+      background:linear-gradient(135deg,#fb7ad4,#b732a9);
+      color:white;
+      text-align:center;
+      padding:50px 20px;
+    }
+
+    header h1{
+      font-size:42px;
+      margin-bottom:10px;
+    }
+
+    /* Navigation */
+    nav{
+      background:#2b2d42;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      padding:15px;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      justify-content:center;
+      gap:25px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ffd60a;
+    }
+
+    /* Content */
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:40px auto;
+    }
+
+    section{
+      background:white;
+      padding:30px;
+      margin-bottom:25px;
+      border-radius:15px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    section h2{
+      color:#e95ce4;
+      margin-bottom:15px;
+    }
+
+    .profile{
+      display:flex;
+      align-items:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .profile img{
+      width:220px;
+      border-radius:15px;
+      border:5px solid #0f0909;
+    }
+
+    .skills ul{
+      margin-left:20px;
+    }
+
+    /* Footer */
+    footer{
+      background:#2b2d42;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+
+      nav ul{
+        flex-direction:column;
+        align-items:center;
+      }
+
+      .profile{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      header h1{
+        font-size:32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>เว็บไซต์แนะนำตัวเอง</h1>
+    <p>ยินดีต้อนรับสู่เว็บไซต์ส่วนตัว</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#about">เกี่ยวกับฉัน</a></li>
+      <li><a href="#skills">ทักษะ</a></li>
+      <li><a href="#contact">ติดต่อ</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container">
+
+    <!-- About -->
+    <section id="about">
+      <h2>เกี่ยวกับฉัน</h2>
+
+      <div class="profile">
+        <img src="S__2621442.jpg" alt="รูปโปรไฟล์">
+
+        <div>
+          <h3>นางสาวจารุวรรณ บุญโสม</h3>
+          <p>
+            นักศึกษาสาขาเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคสว่างแดนดิน
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+      <h2>ทักษะความสามารถ</h2>
+
+      <ul>
+        <li>HTML / CSS / JavaScript</li>
+        <li>Responsive Web Design</li>
+        <li>Computer Network</li>
+        <li>MikroTik & Ubiquiti</li>
+        <li>Windows Server & Linux</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>ช่องทางติดต่อ</h2>
+
+      <p>Email : 68319010032@swdtcmail.com</p>
+      <p>Facebook : Jaruwan Boonsom</p>
+      <p>โทรศัพท์ : 094-909-1620</p>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 เว็บไซต์แนะนำตัวเอง | พัฒนาโดย นางสาวจารุวรรณ บุญโสม</p>
+  </footer>
+
+</body>
+</html>
