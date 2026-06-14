@@ -1,189 +1,112 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>เว็บไซต์แนะนำตัวเอง</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แนะนำตัวเอง</title>
 
-<style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Sarabun',sans-serif;
-}
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f2f6ff;
+      color: #333;
+    }
 
-body{
-    background:#f4f6f9;
-    color:#333;
-}
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
 
-header{
-    background:linear-gradient(135deg,#4facfe,#00f2fe);
-    color:white;
-    text-align:center;
-    padding:50px 20px;
-}
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
 
-header img{
-    width:180px;
-    height:180px;
-    border-radius:50%;
-    border:5px solid white;
-    object-fit:cover;
-    margin-bottom:15px;
-}
+    img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto;
+    }
 
-nav{
-    background:#222;
-    padding:15px;
-    text-align:center;
-}
+    h2 {
+      text-align: center;
+      margin-top: 10px;
+    }
 
-nav a{
-    color:white;
-    text-decoration:none;
-    margin:0 15px;
-    font-weight:bold;
-}
+    p {
+      text-align: center;
+      line-height: 1.6;
+    }
 
-nav a:hover{
-    color:#00f2fe;
-}
+    .info {
+      margin-top: 20px;
+      padding: 10px;
+      background: #f0f4ff;
+      border-radius: 8px;
+    }
 
-section{
-    max-width:1000px;
-    margin:auto;
-    padding:40px 20px;
-}
-
-.card{
-    background:white;
-    padding:25px;
-    margin-bottom:25px;
-    border-radius:15px;
-    box-shadow:0 3px 10px rgba(0,0,0,0.1);
-}
-
-h2{
-    color:#0077cc;
-    margin-bottom:15px;
-}
-
-.skills{
-    display:flex;
-    flex-wrap:wrap;
-    gap:10px;
-}
-
-.skill{
-    background:#0077cc;
-    color:white;
-    padding:8px 15px;
-    border-radius:20px;
-}
-
-.projects{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-}
-
-.project{
-    background:#f9f9f9;
-    padding:20px;
-    border-radius:10px;
-    border-left:5px solid #0077cc;
-}
-
-footer{
-    background:#222;
-    color:white;
-    text-align:center;
-    padding:20px;
-}
-</style>
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      background: #4a90e2;
+      color: white;
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-    <img src="S__2621442.jpg" alt="Profile">
-    <h1>จารุวรรณ บุญโสม</h1>
-    <p>นักศึกษาสาขาเทคโนโลยีสารสนเทศ</p>
-</header>
+  <header>
+    <h1>เว็บไซต์แนะนำตัวเอง</h1>
+  </header>
 
-<nav>
-    <a href="#about">เกี่ยวกับฉัน</a>
-    <a href="#education">การศึกษา</a>
-    <a href="#skills">ทักษะ</a>
-    <a href="#projects">ผลงาน</a>
-    <a href="#contact">ติดต่อ</a>
-</nav>
+  <div class="container">
 
-<section>
+    <!-- รูปโปรไฟล์ -->
+    <img src="S__2621442.jpg" alt="รูปโปรไฟล์">
 
-    <div class="card" id="about">
-        <h2>เกี่ยวกับฉัน</h2>
-        <p>
-            สวัสดีค่ะ ดิฉันชื่อ จารุวรรณ บุญโสม
-            กำลังศึกษาด้านเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคสว่างแดนดิน
-        </p>
+    <h2>จารุวรรณ บุญโสม</h2>
+    <p>กำลังศึกษาอยู่แผนกวิชาเทคโนโลยีสารสนเทศ</p>
+
+    <div class="info">
+      <h3>เกี่ยวกับฉัน</h3>
+      <p>
+        สวัสดีค่ะ ฉันชื่อจารุวรรณ บุญโสม กำลังเรียนรู้การพัฒนาเว็บไซต์
+        สนใจด้านเทคโนโลยี การเขียนโปรแกรม และการออกแบบเว็บไซต์
+      </p>
     </div>
 
-    <div class="card" id="education">
-        <h2>ประวัติการศึกษา</h2>
-        <p><strong>ปวส. สาขาเทคโนโลยีสารสนเทศ</strong></p>
-        <p>วิทยาลัยเทคนิคสว่างแดนดิน</p>
-        <p>ปีการศึกษา 2568 - ปัจจุบัน</p>
+    <div class="info">
+      <h3>ความสามารถ</h3>
+      <ul>
+        <li>HTML / CSS</li>
+        <li>JavaScript เบื้องต้น</li>
+        <li>ออกแบบเว็บไซต์</li>
+      </ul>
     </div>
 
-    <div class="card" id="skills">
-        <h2>ทักษะ</h2>
-        <div class="skills">
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">PHP</div>
-            <div class="skill">MySQL</div>
-            <div class="skill">Python</div>
-        </div>
+    <div class="info">
+      <h3>ติดต่อ</h3>
+      <p>Email: 68319010032@swdtcmail.com</p>
+      <p>Facebook: Jaruwan Boonsom</p>
     </div>
 
-    <div class="card" id="projects">
-        <h2>ผลงาน</h2>
-        <div class="projects">
+  </div>
 
-            <div class="project">
-                <h3>เว็บไซต์ร้านกาแฟ</h3>
-                <p>พัฒนาเว็บไซต์ร้านกาแฟพร้อมระบบสั่งซื้อออนไลน์</p>
-            </div>
-
-            <div class="project">
-                <h3>เว็บไซต์ระบบจัดเก็บข้อมูลนักเรียน</h3>
-                <p>พัฒนาระบบจัดเก็บข้อมูลนักเรียนและผลการเรียน</p>
-            </div>
-
-            <div class="project">
-                <h3>เว็บไซต์โปรไฟล์</h3>
-                <p>ออกแบบเว็บไซต์แนะนำตัวเองแบบ</p>
-            </div>
-
-        </div>
-    </div>
-
-    <div class="card" id="contact">
-        <h2>ติดต่อ</h2>
-        <p>📧 Email : 68319010032@swdtcmail.com</p>
-        <p>📱 โทร : 094-909-1620</p>
-        <p>📘 Facebook : Jaruwan Boonsom</p>
-    </div>
-
-</section>
-
-<footer>
-    <p>© 2026 เว็บไซต์แนะนำตัวเอง โดยนางสาวจารุวรรณ บุญโสม</p>
-</footer>
+  <footer>
+    © 2026 เว็บไซต์ของฉัน
+  </footer>
 
 </body>
 </html>
